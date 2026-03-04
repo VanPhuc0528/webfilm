@@ -1,0 +1,42 @@
+.film-hot {
+  padding: 40px 60px;
+  background-color: #121212;
+}
+
+.film-hot h2 {
+  color: white;
+  background-color: red;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Grid danh sách phim */
+.film-hot-list {
+  display: flex;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+/* Card phim */
+.film-hot-card {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.film-hot-card:hover {
+  transform: scale(1.05);
+}
+
+.film-hot-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.film-hot-card h3 {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #fff;
+  text-align: center;
+}

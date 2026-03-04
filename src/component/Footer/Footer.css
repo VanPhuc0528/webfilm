@@ -1,0 +1,10 @@
+.footer{
+    background-color: black;
+    text-align: center;
+    padding: 10px 0;
+    justify-content: space-between;
+    bottom: 0;
+    color: white;
+    width: 100%;
+    justify-content: center; /* căn giữa ngang */
+}

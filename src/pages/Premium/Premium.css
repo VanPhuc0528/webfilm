@@ -1,0 +1,63 @@
+.premium-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  min-height: 80vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4");
+  background-size: cover;
+  background-position: center;
+}
+
+.premium-header {
+  font-size: 1.0rem;
+  color: white;
+  margin-bottom: 10px;
+  border-radius:15px;
+  background-color: rgb(98, 0, 255);
+  text-align: center;
+}
+
+.header-2 {
+    text-align: center;
+    color: blue;
+}
+
+.pricing-card {
+  font-size: 1rem;
+  color: white;
+  margin-bottom: 10px;
+  background-color: rgba(170, 170, 170, 0.262);
+
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:20px;
+  border-radius:15px;
+}
+
+.card-left{
+  display:flex;
+  flex-direction:column;
+}
+
+.pricing-card h2 {
+  margin-top: 0;
+  color: rgb(47, 0, 255);
+}
+
+.pricing-card p {
+  margin-top: 0;
+  color: rgb(170, 170, 170);
+}
+
+.choose-btn {
+  background-color: rgb(98, 0, 255);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+

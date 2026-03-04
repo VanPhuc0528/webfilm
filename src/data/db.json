@@ -1,0 +1,88 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Mùi Phở",
+      "poster": "poster1.jpg",
+      "description": "Câu chuyện về sự xung đột thế hệ...",
+      "director": "Minh Beta",
+      "year": 2026
+    },
+    {
+      "id": "2",
+      "title": "Mai",
+      "poster": "poster2.jpg",
+      "description": "Trái tim đầy sẹo của Mai...",
+      "director": "Trấn Thành",
+      "year": 2024
+    },
+    {
+      "id": "3",
+      "title": "Con Kể Ba Nghe",
+      "poster": "poster3.jpg",
+      "description": "Con Kể Ba Nghe theo chân...",
+      "director": "Đỗ Quốc Trung",
+      "year": 2026
+    },
+    {
+      "id": "4",
+      "title": "Nhà ba tôi một phòng",
+      "poster": "poster4.jpg",
+      "description": "Lấy bối cảnh một khu chung cư cũ...",
+      "director": "Trường Giang",
+      "year": 2026
+    }
+  ],
+  "plans": [
+    {
+      "month": "1 tháng",
+      "pricePerMonth": 65000,
+      "total": 65000,
+      "nameService": "Gói dịch vụ xem 1 tháng",
+      "timeuse": "30 ngày kể từ ngày thanh toán",
+      "tax": "Đã bao gồm",
+      "id": "8986"
+    },
+    {
+      "month": "3 tháng",
+      "pricePerMonth": 55000,
+      "total": 165000,
+      "nameService": "Gói dịch vụ xem 3 tháng",
+      "timeuse": "90 ngày kể từ ngày thanh toán",
+      "tax": "Đã bao gồm",
+      "id": "196e"
+    },
+    {
+      "month": "6 tháng",
+      "pricePerMonth": 45000,
+      "total": 270000,
+      "nameService": "Gói dịch vụ xem 6 tháng",
+      "timeuse": "180 ngày kể từ ngày thanh toán",
+      "tax": "Đã bao gồm",
+      "id": "5002"
+    },
+    {
+      "month": "12 tháng",
+      "pricePerMonth": 35000,
+      "total": 420000,
+      "nameService": "Gói dịch vụ xem 12 tháng",
+      "timeuse": "360 ngày kể từ ngày thanh toán",
+      "tax": "Đã bao gồm",
+      "id": "5ae7"
+    }
+  ],
+  "users": [
+    {
+      "id": "dd0e",
+      "username": "vanphuc0528",
+      "email": "nguyenharvin700@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "4fa5",
+      "username": "admin",
+      "email": "nguyenvanphuc40600@gmail.com",
+      "password": "28112004"
+    }
+  ]
+}

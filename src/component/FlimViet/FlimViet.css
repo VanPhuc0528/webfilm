@@ -1,0 +1,42 @@
+.film-viet {
+  padding: 40px 60px;
+  background-color: #121212;
+}
+
+.film-viet h2 {
+  color: white;
+  background-color: red;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Grid danh sách phim */
+.film-viet-list {
+  display: flex;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+/* Card phim */
+.film-viet-card {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.film-viet-card:hover {
+  transform: scale(1.05);
+}
+
+.film-viet-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.film-viet-card h3 {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #fff;
+  text-align: center;
+}

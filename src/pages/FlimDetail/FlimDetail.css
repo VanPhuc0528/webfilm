@@ -1,0 +1,41 @@
+.film-detail {
+  display: flex;
+  gap: 40px;
+  padding: 60px;
+  color: white;
+  min-height: 75vh;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4");
+  background-size: cover;
+  background-position: center;
+}
+
+.film-detail img {
+  width: 300px;
+  border-radius: 12px;
+}
+
+.film-info {
+  max-width: 600px;
+}
+
+.film-info h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.film-info p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.watch-btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}

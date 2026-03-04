@@ -1,0 +1,95 @@
+.payment-container{
+    display: flex;
+    align-items: left;
+    padding: 20px;
+    justify-content: center;
+    gap: 35px;
+    min-height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.infor-payment {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    background-color: rgba(170, 170, 170, 0.262);
+}
+
+.infor-payment h1 {
+    text-align: center;
+}
+
+.infor-premium {
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+    margin: 0 auto;
+    background-color: rgba(98, 0, 255, 0.166);
+}
+
+.infor-customer {
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+    margin: 20px auto;
+    background-color: rgba(98, 0, 255, 0.166);
+}
+
+.qr-payment {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    background-color: rgba(170, 170, 170, 0.262);
+}
+
+.infor-notice{
+    text-align: center;
+    width: 80%;
+    margin: 0 auto 30px auto; /* thêm 30px dưới */
+    padding: 20px;
+    background-color: rgba(98, 0, 255, 0.166);
+    border-radius: 15px;
+}
+
+.infor-notice p {
+    color: orange;
+}
+
+.infor-notice button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(98, 0, 255);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.qr-wrapper{
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.qr-wrapper img{
+    width:100%;
+    border-radius:20px;
+}
+
+.qr-lock{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: rgba(0,0,0,0.6);
+    color:white;
+    border-radius:20px;
+    font-weight:bold;
+}
